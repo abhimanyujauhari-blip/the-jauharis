@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE JAUHARI'S BEST WEBSITE | Fine Jewellery &amp; Luxury Boutique</title>
+
+    <!-- Google Fonts: Cinzel & Playfair Display (Luxury Headings) + Plus Jakarta Sans (Clean Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           1. BASIC RESET & LUXURY COLOR PALETTE (CSS Box Model - Exp 6)
+           ========================================================= */
+        :root {
+            --navy-dark: #0a0f1d;
+            --navy-mid: #111827;
+            --gold: #d4af37;
+            --gold-bright: #f5c542;
+            --gold-deep: #b48a1e;
+            --ivory: #fdfbf7;
+            --ivory-card: #ffffff;
+            --text-dark: #111827;
+            --text-muted: #64748b;
+            --border-soft: #e6dfd1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+            background-color: var(--ivory);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Editorial Section Headings */
+        .section-header {
+            text-align: center;
+            margin-bottom: 36px;
+        }
+
+        .section-eyebrow {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold-deep);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            letter-spacing: 1px;
+        }
+
+        .section-divider {
+            width: 72px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 12px auto 0 auto;
+        }
+
+        .section-spacing {
+            padding: 64px 0;
+        }
+
+        /* =========================================================
+           2. TOP ANNOUNCEMENT BAR
+           ========================================================= */
+        .announcement-bar {
+            background-color: #060913;
+            color: var(--gold-bright);
+            text-align: center;
+            padding: 8px 16px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+        }
+
+        /* =========================================================
+           3. STICKY HEADER & PURE CSS HAMBURGER NAVBAR (Exp 7 & 10)
+           ========================================================= */
+        header {
+            background-color: rgba(10, 15, 29, 0.96);
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1.5px solid var(--gold);
+            box-shadow: 0 6px 24px rgba(10, 15, 29, 0.35);
+            backdrop-filter: blur(8px);
+        }
+
+        .navbar {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Brand Logo with Tagline */
+        .brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .brand-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1.45rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: #ffffff;
+        }
+
+        .brand-name span {
+            color: var(--gold);
+        }
+
+        .brand-tagline {
+            font-size: 0.65rem;
+            letter-spacing: 3.5px;
+            text-transform: uppercase;
+            color: var(--gold-bright);
+            margin-top: 3px;
+            padding-left: 26px;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 26px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #e2e8f0;
+            padding: 6px 4px;
+            border-bottom: 2px solid transparent;
+            transition: color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-bright);
+            border-bottom-color: var(--gold);
+        }
+
+        /* Action Buttons */
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-outline-gold {
+            border: 1px solid var(--gold);
+            color: var(--gold-bright);
+            padding: 8px 18px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            transition: all 0.25s ease;
+        }
+
+        .btn-outline-gold:hover {
+            background-color: var(--gold);
+            color: var(--navy-dark);
+        }
+
+        .btn-solid-gold {
+            background: linear-gradient(135deg, var(--gold-deep) 0%, var(--gold) 50%, var(--gold-bright) 100%);
+            color: var(--navy-dark);
+            padding: 8px 18px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-solid-gold:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.45);
+        }
+
+        /* Pure CSS Checkbox Hack for Mobile Menu (Zero JavaScript) */
+        #menu-toggle {
+            display: none;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.7rem;
+            color: var(--gold-bright);
+            cursor: pointer;
+            user-select: none;
+        }
+
+        /* =========================================================
+           4. FULL-WIDTH LUXURY HERO SECTION
+           ========================================================= */
+        .hero {
+            position: relative;
+            min-height: 76vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            background-color: var(--navy-dark);
+            background-image:
+                linear-gradient(135deg, rgba(10, 15, 29, 0.88) 0%, rgba(17, 24, 39, 0.72) 55%, rgba(10, 15, 29, 0.90) 100%),
+                url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=85');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 24px;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .hero-inner {
+            max-width: 780px;
+        }
+
+        .hero-pill {
+            display: inline-block;
+            border: 1px solid rgba(212, 175, 55, 0.65);
+            background-color: rgba(10, 15, 29, 0.6);
+            color: var(--gold-bright);
+            padding: 6px 18px;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3.1rem;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: 1.5px;
+            margin-bottom: 18px;
+            color: #ffffff;
+        }
+
+        .hero h1 span {
+            color: var(--gold-bright);
+        }
+
+        .hero p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.25rem;
+            color: #e2e8f0;
+            margin-bottom: 34px;
+            line-height: 1.7;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .hero-btn-primary {
+            background: linear-gradient(135deg, var(--gold-deep) 0%, var(--gold) 50%, var(--gold-bright) 100%);
+            color: var(--navy-dark);
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 15px 34px;
+            border-radius: 4px;
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .hero-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(245, 197, 66, 0.5);
+        }
+
+        .hero-btn-secondary {
+            border: 1.5px solid #ffffff;
+            color: #ffffff;
+            font-size: 0.88rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 14px 30px;
+            border-radius: 4px;
+            transition: all 0.25s ease;
+        }
+
+        .hero-btn-secondary:hover {
+            border-color: var(--gold-bright);
+            color: var(--gold-bright);
+        }
+
+        /* =========================================================
+           5. CATEGORY HIGHLIGHTS ROW (Flexbox - Exp 8)
+           ========================================================= */
+        .categories-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .category-card {
+            flex: 1;
+            min-width: 210px;
+            background-color: var(--ivory-card);
+            border: 1px solid var(--border-soft);
+            border-top: 3px solid var(--gold);
+            border-radius: 16px 16px 6px 6px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(10, 15, 29, 0.04);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 26px rgba(180, 138, 30, 0.14);
+        }
+
+        .category-icon {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .category-card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 4px;
+        }
+
+        .category-card span {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        /* =========================================================
+           6. FEATURED COLLECTIONS: 8-PRODUCT GRID (CSS Grid - Exp 9)
+           Desktop (>=1024px): 4 cols | Tablet: 2 cols | Mobile: 1 col
+           ========================================================= */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .product-card {
+            background-color: var(--ivory-card);
+            border: 1px solid var(--border-soft);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(10, 15, 29, 0.04);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 14px 30px rgba(10, 15, 29, 0.12);
+        }
+
+        /* Image Wrapper with Hover Zoom Effect */
+        .product-img-wrap {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            background-color: #1e293b; /* Fallback dark color if image is slow */
+            overflow: hidden;
+        }
+
+        .product-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-img-wrap img {
+            transform: scale(1.08);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: rgba(10, 15, 29, 0.85);
+            color: var(--gold-bright);
+            border: 1px solid var(--gold);
+            padding: 4px 10px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            border-radius: 3px;
+        }
+
+        .product-body {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            justify-content: space-between;
+        }
+
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 6px;
+        }
+
+        .product-desc {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+
+        .product-rating {
+            font-size: 0.82rem;
+            color: var(--gold-deep);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .price-now {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+        }
+
+        .price-mrp {
+            font-size: 0.88rem;
+            color: #94a3b8;
+            text-decoration: line-through;
+        }
+
+        .add-bag-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: var(--navy-dark);
+            color: var(--gold-bright);
+            border: 1px solid var(--navy-dark);
+            padding: 11px;
+            border-radius: 4px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            transition: all 0.25s ease;
+        }
+
+        .add-bag-btn:hover {
+            background: linear-gradient(135deg, var(--gold-deep), var(--gold));
+            border-color: var(--gold-deep);
+            color: var(--navy-dark);
+        }
+
+        /* =========================================================
+           7. FESTIVE COMBO OFFERS TABLE (HTML Tables - Exp 3)
+           ========================================================= */
+        .table-container {
+            overflow-x: auto;
+            background-color: var(--ivory-card);
+            border: 1px solid var(--border-soft);
+            border-radius: 8px;
+            box-shadow: 0 6px 20px rgba(10, 15, 29, 0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+            text-align: left;
+        }
+
+        caption {
+            caption-side: top;
+            text-align: left;
+            padding: 18px 22px;
+            font-family: 'Cinzel', serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            background-color: #faf3e0;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        thead th {
+            background-color: var(--navy-dark);
+            color: var(--gold-bright);
+            padding: 15px 20px;
+            font-family: 'Cinzel', serif;
+            font-size: 0.88rem;
+            letter-spacing: 0.8px;
+            border: 1px solid #1e293b;
+        }
+
+        tbody td {
+            padding: 14px 20px;
+            font-size: 0.92rem;
+            color: #334155;
+            border: 1px solid var(--border-soft);
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #faf8f4;
+        }
+
+        tbody tr:hover {
+            background-color: #fdf6e3;
+        }
+
+        .offer-pill {
+            display: inline-block;
+            background-color: var(--navy-dark);
+            color: var(--gold-bright);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 4px 10px;
+            border-radius: 3px;
+            letter-spacing: 0.5px;
+        }
+
+        /* =========================================================
+           8. QUICK ORDER / INQUIRY FORM (HTML Forms - Exp 4 & 5)
+           ========================================================= */
+        .form-wrapper {
+            background-color: var(--ivory-card);
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            padding: 36px;
+            box-shadow: 0 8px 26px rgba(10, 15, 29, 0.06);
+        }
+
+        fieldset {
+            border: 1.5px solid var(--gold);
+            border-radius: 8px;
+            padding: 28px;
+        }
+
+        legend {
+            font-family: 'Cinzel', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            padding: 0 14px;
+            letter-spacing: 0.8px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--navy-dark);
+            letter-spacing: 0.3px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d6cfc2;
+            border-radius: 4px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.94rem;
+            color: var(--navy-dark);
+            background-color: #fdfbf7;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: var(--gold);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+        }
+
+        .form-buttons {
+            margin-top: 24px;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn-submit {
+            background: linear-gradient(135deg, var(--gold-deep) 0%, var(--gold) 50%, var(--gold-bright) 100%);
+            color: var(--navy-dark);
+            border: none;
+            padding: 13px 32px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-reset {
+            background-color: transparent;
+            color: var(--navy-dark);
+            border: 1.5px solid #cbd5e1;
+            padding: 12px 26px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-reset:hover {
+            border-color: var(--navy-dark);
+            background-color: #f1f5f9;
+        }
+
+        /* =========================================================
+           9. LUXURY DARK NAVY FOOTER + POWERED BY VANSH
+           ========================================================= */
+        footer {
+            background-color: var(--navy-dark);
+            color: #cbd5e1;
+            padding: 56px 24px 28px 24px;
+            margin-top: 20px;
+            border-top: 2.5px solid var(--gold);
+        }
+
+        .footer-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr;
+            gap: 36px;
+            padding-bottom: 36px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+        }
+
+        .footer-col h4 {
+            font-family: 'Cinzel', serif;
+            color: var(--gold-bright);
+            font-size: 1.05rem;
+            letter-spacing: 1px;
+            margin-bottom: 14px;
+        }
+
+        .footer-col p {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            max-width: 340px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 9px;
+            font-size: 0.9rem;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--gold-bright);
+        }
+
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+            padding-top: 24px;
+        }
+
+        .copyright {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-bottom: 10px;
+        }
+
+        .powered-by {
+            font-family: 'Cinzel', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--gold-bright);
+        }
+
+        /* =========================================================
+           10. MEDIA QUERIES FOR RESPONSIVENESS (Exp 9 & 10)
+           ========================================================= */
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                background-color: var(--navy-mid);
+                padding: 18px 0;
+                border-radius: 6px;
+                border: 1px solid rgba(212, 175, 55, 0.35);
+                text-align: center;
+                order: 4;
+            }
+
+            /* Pure CSS toggle using checkbox hack */
+            #menu-toggle:checked ~ .nav-links {
+                display: flex;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-col p {
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 62vh;
+                padding: 60px 18px;
+            }
+
+            .hero h1 {
+                font-size: 1.85rem;
+            }
+
+            .hero p {
+                font-size: 1.05rem;
+            }
+
+            .brand-name {
+                font-size: 1.2rem;
+            }
+
+            .btn-outline-gold,
+            .btn-solid-gold {
+                padding: 6px 12px;
+                font-size: 0.72rem;
+            }
+
+            .form-wrapper {
+                padding: 20px;
+            }
+
+            fieldset {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="announcement-bar">
+        Complimentary Insured Shipping Across India &nbsp;|&nbsp; BIS 916 Hallmark Certified Gold
+    </div>
+
+    <!-- ==================== STICKY HEADER & NAVBAR ==================== -->
+    <header id="home">
+        <nav class="navbar">
+            <!-- Brand Logo -->
+            <a href="#home" class="brand">
+                <span class="brand-name"><span>&#9830;</span> THE JAUHARI'S</span>
+                <span class="brand-tagline">Best Website</span>
+            </a>
+
+            <!-- Pure CSS Hamburger Toggle (No JavaScript) -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">&#9776;</label>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Action Buttons -->
+            <div class="nav-actions">
+                <a href="#order" class="btn-outline-gold">Login</a>
+                <a href="#order" class="btn-solid-gold">&#128722; Bag (0)</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== FULL-WIDTH LUXURY HERO ==================== -->
+    <section class="hero">
+        <div class="hero-inner">
+            <span class="hero-pill">Heritage Jewellery &amp; Luxury Boutique</span>
+            <h1>Timeless Royal Craftsmanship at <span>THE JAUHARI'S</span></h1>
+            <p>Experience heirloom-quality gold, ethically sourced diamonds, and Swiss horology curated for life's most unforgettable celebrations.</p>
+            <div class="hero-cta-group">
+                <a href="#collections" class="hero-btn-primary">Explore Collections</a>
+                <a href="#offers" class="hero-btn-secondary">Festive Offers</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- ==================== CATEGORY HIGHLIGHTS ROW (Flexbox) ==================== -->
+        <section class="section-spacing">
+            <div class="section-header">
+                <span class="section-eyebrow">Curated Departments</span>
+                <h2 class="section-title">Shop By Category</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="categories-row">
+                <a href="#collections" class="category-card">
+                    <span class="category-icon">&#128142;</span>
+                    <h3>Bridal Sets</h3>
+                    <span>Kundan &amp; Polki Heritage</span>
+                </a>
+                <a href="#collections" class="category-card">
+                    <span class="category-icon">&#8986;</span>
+                    <h3>Luxury Watches</h3>
+                    <span>Swiss Automatic Gold</span>
+                </a>
+                <a href="#collections" class="category-card">
+                    <span class="category-icon">&#128141;</span>
+                    <h3>Diamond Rings</h3>
+                    <span>GIA Certified Solitaires</span>
+                </a>
+                <a href="#collections" class="category-card">
+                    <span class="category-icon">&#10024;</span>
+                    <h3>Necklaces</h3>
+                    <span>Pearls, Gold &amp; Emeralds</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================== FEATURED COLLECTIONS (8-PRODUCT GRID) ==================== -->
+        <section id="collections" class="section-spacing">
+            <div class="section-header">
+                <span class="section-eyebrow">New Arrivals 2027</span>
+                <h2 class="section-title">Featured Collections</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- 1. Kundan Bridal Necklace Set -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85" alt="Kundan Bridal Necklace Set" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Kundan Bridal Necklace Set</h3>
+                            <p class="product-desc">22K hallmark gold-finished bridal choker with uncut Kundan stones.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.9)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;48,999</span>
+                                <span class="price-mrp">&#8377;62,000</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Royal Diamond Solitaire Ring -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Certified</span>
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85" alt="Royal Diamond Solitaire Ring" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Royal Diamond Solitaire Ring</h3>
+                            <p class="product-desc">Brilliant-cut solitaire diamond set in an 18K rose &amp; white gold band.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.8)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;74,500</span>
+                                <span class="price-mrp">&#8377;89,999</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Antique Gold Bangles (Set of 4) -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Heritage</span>
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85" alt="Antique Gold Bangles Set of 4" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Antique Gold Bangles (Set of 4)</h3>
+                            <p class="product-desc">Hand-carved temple motif bangles crafted in rich antique gold finish.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; (4.6)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;36,999</span>
+                                <span class="price-mrp">&#8377;45,500</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Emerald Drop Earrings -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Limited</span>
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85" alt="Emerald Drop Earrings" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Emerald Drop Earrings</h3>
+                            <p class="product-desc">Zambian green emerald teardrops framed by sparkling micro-pave diamonds.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.9)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;29,499</span>
+                                <span class="price-mrp">&#8377;38,000</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Swiss Automatic Gold Watch -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Horology</span>
+                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=85" alt="Swiss Automatic Gold Watch" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Swiss Automatic Gold Watch</h3>
+                            <p class="product-desc">Sapphire crystal timepiece with brushed gold bezel and midnight dial.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.9)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;1,12,000</span>
+                                <span class="price-mrp">&#8377;1,35,000</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Pearl Choker Necklace -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Classic</span>
+                        <img src="https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=800&q=85" alt="Pearl Choker Necklace" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Pearl Choker Necklace</h3>
+                            <p class="product-desc">Lustrous South Sea freshwater pearls strung with an 18K gold clasp.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; (4.7)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;21,999</span>
+                                <span class="price-mrp">&#8377;28,500</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Rose Gold Bracelet -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Trending</span>
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=85" alt="Rose Gold Bracelet" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Rose Gold Bracelet</h3>
+                            <p class="product-desc">Sleek everyday luxury cuff accented with flush-set diamond stations.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.8)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;18,750</span>
+                                <span class="price-mrp">&#8377;24,999</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Men's Royal Sherwani Brooch & Cufflinks -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge">Menswear</span>
+                        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=800&q=85" alt="Men's Royal Sherwani Brooch and Luxury Cufflinks" loading="lazy">
+                    </div>
+                    <div class="product-body">
+                        <div>
+                            <h3 class="product-title">Royal Brooch &amp; Cufflinks Set</h3>
+                            <p class="product-desc">Gold-plated sherwani brooch paired with engraved onyx dress cufflinks.</p>
+                            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; (4.7)</div>
+                        </div>
+                        <div>
+                            <div class="price-row">
+                                <span class="price-now">&#8377;12,499</span>
+                                <span class="price-mrp">&#8377;16,999</span>
+                            </div>
+                            <a href="#order" class="add-bag-btn">Add to Bag</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ==================== FESTIVE COMBO OFFERS TABLE (Exp 3) ==================== -->
+        <section id="offers" class="section-spacing">
+            <div class="section-header">
+                <span class="section-eyebrow">Exclusive Privileges</span>
+                <h2 class="section-title">Festive Combo Offers</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <caption>Royal New Year Showcase &mdash; Curated Combo Pricing &amp; Savings</caption>
+                    <thead>
+                        <tr>
+                            <th>Collection</th>
+                            <th>Combo Offer Details</th>
+                            <th>Privilege Code</th>
+                            <th>Savings</th>
+                            <th>Validity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2"><strong>Bridal Couture</strong></td>
+                            <td>Kundan Bridal Necklace Set + Antique Gold Bangles</td>
+                            <td>ROYALBRIDE</td>
+                            <td><span class="offer-pill">30% OFF</span></td>
+                            <td>Till 20 Jan 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Pearl Choker Necklace + Emerald Drop Earrings</td>
+                            <td>HERITAGE20</td>
+                            <td><span class="offer-pill">22% OFF</span></td>
+                            <td>Till 15 Jan 2027</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Gentleman's Edit</strong></td>
+                            <td>Swiss Automatic Gold Watch + Royal Brooch &amp; Cufflinks</td>
+                            <td>CROWN25</td>
+                            <td><span class="offer-pill">25% OFF</span></td>
+                            <td>Till 25 Jan 2027</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><strong>Complimentary Insured Delivery &amp; Velvet Gift Box</strong> on orders above &#8377;25,000</td>
+                            <td>LUXEFREE</td>
+                            <td><span class="offer-pill">FREE</span></td>
+                            <td>All Year</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ==================== QUICK ORDER / INQUIRY FORM (Exp 4 & 5) ==================== -->
+        <section id="order" class="section-spacing">
+            <div class="section-header">
+                <span class="section-eyebrow">Private Concierge</span>
+                <h2 class="section-title">Quick Order &amp; Inquiry</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="form-wrapper">
+                <form action="#home" method="get">
+                    <fieldset>
+                        <legend>Client &amp; Delivery Information</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullname">Full Name *</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Mobile Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="selection">Select Jewellery Piece *</label>
+                                <select id="selection" name="selection" required>
+                                    <option value="">-- Choose a Piece --</option>
+                                    <option value="kundan">Kundan Bridal Necklace Set (&#8377;48,999)</option>
+                                    <option value="solitaire">Royal Diamond Solitaire Ring (&#8377;74,500)</option>
+                                    <option value="bangles">Antique Gold Bangles (&#8377;36,999)</option>
+                                    <option value="emerald">Emerald Drop Earrings (&#8377;29,499)</option>
+                                    <option value="watch">Swiss Automatic Gold Watch (&#8377;1,12,000)</option>
+                                    <option value="pearl">Pearl Choker Necklace (&#8377;21,999)</option>
+                                    <option value="bracelet">Rose Gold Bracelet (&#8377;18,750)</option>
+                                    <option value="brooch">Royal Brooch &amp; Cufflinks (&#8377;12,499)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="address">Delivery Address / Special Request *</label>
+                                <textarea id="address" name="address" rows="3" placeholder="House No., Street, City, PIN Code or custom engraving request" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn-submit">Confirm Order Inquiry</button>
+                            <button type="reset" class="btn-reset">Reset Form</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== LUXURY DARK NAVY FOOTER ==================== -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>THE JAUHARI'S BEST WEBSITE</h4>
+                <p>Crafting heirloom jewellery, rare gemstones, and royal luxury essentials with BIS Hallmark assurance and timeless elegance.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collections">Featured Collections</a></li>
+                    <li><a href="#offers">Festive Combo Offers</a></li>
+                    <li><a href="#order">Quick Order &amp; Inquiry</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Flagship Showroom</h4>
+                <ul>
+                    <li>Connaught Place, New Delhi &amp; Ghaziabad, India</li>
+                    <li>Concierge: +91 120 7135112</li>
+                    <li>Email: concierge@thejauharis.in</li>
+                    <li>Hours: Mon &ndash; Sun, 11:00 AM &ndash; 8:30 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2027 THE JAUHARI'S BEST WEBSITE. All Rights Reserved.</p>
+            <p class="powered-by">Powered by Vansh</p>
+        </div>
+    </footer>
+
+</body>
+</html>
